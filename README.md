@@ -1,35 +1,18 @@
-# Mahjong Solitaire : Tile Match - The Classic Mahjong Experience
+# Mahjong Solitaire: Tile Match — Website
 
-Mahjong Native redesigns the classic tile-matching puzzle for modern mobile devices. Whether you're taking a quick break or settling in for a long strategy session, Mahjong Native's smooth animations and relaxing atmosphere will draw you in. From special layouts like the Butterfly to classic arrangements, every level offers a delightful challenge for both beginners and masters.
+Official static website and legal pages for **Mahjong Solitaire: Tile Match** (iOS).
 
----
+## Structure
 
-## Key Features
+- `index.html` — Landing page featuring the iOS showcase, 4 layouts, features, interactive screenshot gallery, and support section.
+- `styles.css` — Shared responsive dark-slate design system.
+- `privacy-policy.html` — Privacy Policy (including local storage & Google AdMob / iOS ATT details).
+- `terms-and-conditions.html` — Terms and Conditions.
+- `app-ads.txt` — AdMob authorized seller verification file.
+- `favicon.ico`, `site.webmanifest`, `assets/` — Multi-size favicons, Apple Touch Icon, 512px app icon, and iPhone screenshots (`1.PNG`–`5.PNG`).
 
-### 🦋 Diverse and Challenging Layouts
-Explore levels with unique strategic depth, ranging from the classic "Turtle" layout to the aesthetic "Butterfly" arrangement. Every game is a new adventure!
+## Support
 
-### 🎨 Stunning Themes and Visuals
-Choose a theme that suits your style. Each theme comes with special backgrounds and matching tile sets to enhance your gaming experience.
-
-### 💡 Smart Hint System
-Stuck? No problem. Our smart hint system shows you playable moves without breaking the flow of the game. It's there only when you need it.
-
-### 💾 Auto-Save and Resume
-Don't worry if life interrupts. Leave your game whenever you want; when you return, pick up exactly where you left off, with the same score and time.
-
-### 🏆 Score and Time Tracking
-Beat your own records! Track your performance with our advanced timer and scoring system, and improve every day.
-
-### 🌍 Multi-Language Support
-Mahjong Native speaks your language. Feel at home with a fully localized interface.
-
----
-
-## Contact and Support
-Have questions or suggestions? Contact us:
-**Email:** sevinc.aeren@gmail.com
-**Privacy Policy:** [Privacy Policy](privacy-policy)
-**Terms and Conditions:** [Terms and Conditions](terms-and-conditions)
-
-&copy; 2025 Mahjong Native. All rights reserved.
+- **Email:** sevinc.aeren@gmail.com
+- **Privacy Policy:** [privacy-policy.html](privacy-policy.html)
+- **Terms & Conditions:** [terms-and-conditions.html](terms-and-conditions.html)
